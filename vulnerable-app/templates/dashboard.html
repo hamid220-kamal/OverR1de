@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ColdBox App - Admin Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; background-color: #f0fff0; }
+        .nav { margin-bottom: 20px; }
+        a { margin: 0 10px; text-decoration: none; color: blue; }
+        .box { display: inline-block; padding: 30px; border: 2px solid green; background: white; }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <a href="/">Home</a> | 
+        <a href="/login">Admin Login</a> | 
+        <a href="/search">Search Products</a>
+    </div>
+    
+    <div class="box">
+        <h1>Welcome to the Admin Dashboard!</h1>
+        <p>You have successfully logged in via SQL Injection!</p>
+        <p>If your session ID hasn't changed since you loaded the home page, you are also vulnerable to <strong>Session Fixation</strong>.</p>
+    </div>
+</body>
+</html>

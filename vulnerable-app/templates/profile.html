@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ColdBox App - User Profile</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; }
+        .nav { margin-bottom: 20px; }
+        a { margin: 0 10px; text-decoration: none; color: blue; }
+        .profile-card { display: inline-block; padding: 30px; border: 1px solid #333; background: #eef; border-radius: 8px; }
+        h2 { color: #333; }
+        .private { color: red; font-weight: bold; margin-top: 20px; border: 1px dashed red; padding: 10px;}
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <a href="/">Home</a> | 
+        <a href="/login">Admin Login</a> | 
+        <a href="/search">Search</a> |
+        <a href="/comments">Comments</a> |
+        <a href="/profile?id=1">Profile</a>
+    </div>
+    
+    <h1>User Profile Viewer</h1>
+    
+    <div class="profile-card">
+        <h2>Profile Name: {{ username }}</h2>
+        <div class="private">
+            <p><strong>SECRET DATA:</strong></p>
+            <p>{{ private_data }}</p>
+        </div>
+    </div>
+    
+    <p style="margin-top: 30px; color: #666; font-size: 12px;">
+        <em>Note: You should only be able to view your own profile.</em>
+    </p>
+</body>
+</html>
